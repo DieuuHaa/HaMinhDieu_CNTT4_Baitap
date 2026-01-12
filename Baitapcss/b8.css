@@ -1,0 +1,6 @@
+input[type="text"]:hover{
+    border: 2px solid blue;
+}
+input[type="password"]:hover {
+    border: 2px solid red;
+}

@@ -1,0 +1,9 @@
+.alert{
+    background-color: rgb(241, 241, 146);
+    color:black;
+    padding: 12px;
+} 
+.alert:hover{
+    background-color: orange;
+    color:aliceblue;
+}
